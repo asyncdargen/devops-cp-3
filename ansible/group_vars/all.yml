@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/asyncdargen/devops-cp-3"
+app_tag: "165364bd4bbd2375da0912194cdc37dc1a72a914"
+app_container_name: "devops-cp-3"
+app_host_port: 5000
+app_internal_port: 5000
