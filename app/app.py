@@ -17,7 +17,7 @@ def create_app():
         """Возвращает сведения о службе."""
         return jsonify(
             service="devops-cp-3",
-            version="1.0.0",
+            version="1.1.0-vasilev",
             status="running",
         )
 
